@@ -1,4 +1,4 @@
-## An Example for Car Kiln:
+1. ## An Example for Car Kiln:
 `{
   "type": "immersiveindustry:car_kiln",
   "inputs": [
