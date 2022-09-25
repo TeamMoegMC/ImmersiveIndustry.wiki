@@ -2,13 +2,13 @@
 ```
 {
   "type": "immersiveindustry:crucible",
-  "result": {
-    "item": "immersiveengineering:ingot_steel"
-  },
   "inputs": [
     {"item": "minecraft:iron_ingot"},
     {"item": "minecraft:sand"}
   ],
+  "result": {
+    "item": "immersiveengineering:ingot_steel"
+  },
   "time": 1200
 }
 ```
