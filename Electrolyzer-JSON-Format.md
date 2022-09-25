@@ -1,0 +1,24 @@
+### Example of Electrolyzer:
+```
+{
+  "type":"immersiveindustry:electrolyzer",
+  "input":{
+    "item":"immersiveengineering:ore_aluminum"
+  },
+  "fluid":{
+    "tag":"minecraft:water",
+      "amount": 1000
+  },
+  "result_fluid": {
+    "fluid": "minecraft:water",
+    "amount": 1000
+  },
+  "result": {
+    "item": "immersiveengineering:dust_aluminum",
+    "count": 3
+  },
+  "large_only":true,
+  "time": 10,
+  "tickEnergy": 32
+}
+```
