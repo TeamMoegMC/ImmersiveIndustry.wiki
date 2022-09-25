@@ -1,22 +1,22 @@
-1. ## An Example for Car Kiln:
+# An Example for Car Kiln:
 `{
-  "type": "immersiveindustry:car_kiln",
-  "inputs": [
-    {
-     "base_ingredient":{"item":"rankine:fire_clay_ball"},
-     "count": 3
-    },
-    {
-      "base_ingredient":{"item":"kubejs:aluminium_oxide_dust"},
-      "count": 5
-    },
-    {
-      "item": "immersiveengineering:dust_hop_graphite"
-    }
-  ],
-  "result": {
-    "item": "immersiveindustry:refractory_kiln_brick",
-    "count": 3
-  },
-  "time": 600
+  "type": "immersiveindustry:car_kiln",\
+  "inputs": [\
+    {\
+     "base_ingredient":{"item":"rankine:fire_clay_ball"},\
+     "count": 3\
+    },\
+    {\
+      "base_ingredient":{"item":"kubejs:aluminium_oxide_dust"},\
+      "count": 5\
+    },\
+    {\
+      "item": "immersiveengineering:dust_hop_graphite"\
+    }\
+  ],\
+  "result": {\
+    "item": "immersiveindustry:refractory_kiln_brick",\
+    "count": 3\
+  },\
+  "time": 600\
 }`
